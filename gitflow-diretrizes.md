@@ -3,3 +3,4 @@
 ## b) Branch develop (permanente) criada a partir da main.
 ## c) Feature de biometria desenvolvida em branch temporaria.
 ## d) Feature de biometria integrada na branch develop.
+## e) Branch de release criada. Versao 1.0.0 preparada.
