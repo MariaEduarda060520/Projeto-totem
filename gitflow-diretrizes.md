@@ -4,3 +4,4 @@
 ## c) Feature de biometria desenvolvida em branch temporaria.
 ## d) Feature de biometria integrada na branch develop.
 ## e) Branch de release criada. Versao 1.0.0 preparada.
+## f) Branch de hotfix criada para corrigir travamento da tela inicial.
